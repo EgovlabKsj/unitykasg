@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>राष्ट्रीय एकता दिवस प्रमाण पत्र</title>
+
+<!-- Baloo 2 font -->
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2&display=swap" rel="stylesheet">
+
+<!-- html2canvas -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Baloo 2', cursive;
+  background: #f7f1e8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#form-area {
+  margin-top: 40px;
+  text-align: center;
+}
+
+input, button {
+  font-family: 'Baloo 2', cursive;
+  font-size: 18px;
+  padding: 8px 16px;
+  margin: 8px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+}
+
+button {
+  background-color: #0a66c2;
+  color: #fff;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #094b9e;
+}
+
+#certificate-container {
+  position: relative;
+  width: 1086px;
+  height: 768px;
+  background-image: url('2.png');
+  background-size: cover;
+  background-position: center;
+  color: #000;
+  display: none;
+}
+
+#cert-number {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  font-size: 10px;
+}
+
+#certificate-text {
+  position: absolute;
+  top: 260px;
+  left: 140px;
+  right: 140px;
+  font-size: 18px;
+  line-height: 1.7;
+  text-align: justify;
+}
+</style>
+</head>
+<body>
+
+<h2>राष्ट्रीय एकता दिवस प्रमाण पत्र जनरेटर</h2>
+
+<div id="form-area">
+  <input type="text" id="name-input" placeholder="अपना नाम दर्ज करें">
+  <button id="download-btn">प्रमाण पत्र डाउनलोड करें</button>
+</div>
+
+<div id="certificate-container">
+  <div id="cert-number">Certificate No: <span id="certId"></span></div>
+  <div id="certificate-text">
+    <p>
+      विकास खण्ड कासगंज में अध्ययनरत छात्र/छात्रा 
+      <b><span id="student-name">____</span></b> 
+      ने जनपद कासगंज में 31 अक्टूबर 2025 को “राष्ट्रीय एकता दिवस” के महत्व को समझ कर, आयोजित कार्यक्रमों में सक्रिय भागीदारी की है।
+      लौह पुरुष सरदार वल्लभभाई पटेल जी की 150वीं जयंती के अवसर पर आयोजित राष्ट्रीय एकता दिवस पर भारत की अखंडता, 
+      एकता और सौहार्द के उस अदम्य भाव को पुनः स्मरण करना है, जिसकी कल्पना सरदार पटेल ने एक सशक्त और एकजुट भारत के लिए की थी।<br><br>
